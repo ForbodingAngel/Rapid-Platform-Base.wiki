@@ -10,7 +10,7 @@ It started out as a relatively simple and small project to make it super easy an
 
 Rapid Platform Base originally started as a base theme and wordpress install for The Rapid Platform (http://www.therapidplatform.com). It has since grown further than Rapid Platform and is now it's own framework.
 
-Using the plugins provided and the customization options therein, this framework will allow you to erect custom sites in minutes. I even use it on my own company site (http://www.it-magique.com), and it is in use for quite a few other sites on the web as well.
+Using the plugins provided and the customization options therein, this framework will allow you to erect custom sites in minutes. I even use it on my own company site (http://www.visceralit.com), and it is in use for quite a few other sites on the web as well.
 
 The layout is broken into several sections. The header area has 3 widget areas, Menu above, Header, and Menu below. In case it isn't obvious, the menu areas are there in case you want a horizontal menu. The theme supports sticky navigation menus (menus that stick to the top of the screen when you scroll past them) as well as simple static header menus. Sidebar menus are also supported.
 
